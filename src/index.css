@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-brand-blue: #0F172A;
+  --color-brand-vibrant-blue: #2563EB;
+  --color-brand-gold: #F59E0B;
+  --color-brand-emerald: #10B981;
+  --color-brand-violet: #8B5CF6;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-brand-blue bg-[#FAFAFA] antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-sans font-extrabold tracking-tight;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-vibrant-blue to-brand-violet;
+  }
+}
